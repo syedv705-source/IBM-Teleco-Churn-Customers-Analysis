@@ -27,3 +27,17 @@ An end-to-end 4-page Power BI report analyzing customer retention, churn drivers
 ## Repository Contents
 - `Telco-Customer-Churn-Dashboard.pbix` — Power BI report file
 - `assets/` — Exported 16:9 page screenshots and custom canvas backgrounds
+
+## Dashboard Previews
+### 1. Executive Overview
+![Executive Overview](page1-overview.png)
+
+### 2. Customer & Contract Analysis
+![Customer and Contract Analysis](page2-customer-contract.png)
+
+### 3. Services & Payment Deep-Dive
+![Services and Payment Deep-Dive](page3-services-payment.png)
+
+### 4. Financial Exposure & Recommendations
+![Financial Exposure and Recommendations](page4-financial-recommendations.png)
+
