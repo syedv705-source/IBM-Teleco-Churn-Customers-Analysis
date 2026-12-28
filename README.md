@@ -31,14 +31,14 @@ An end-to-end 4-page Power BI report analyzing customer retention, churn drivers
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview](Executive%20Overview-1.webp)
+![Executive Overview](<img width="1167" height="745" alt="Executive Overview-1" src="https://github.com/user-attachments/assets/72bfa51c-4c79-4f96-ad56-5fc26d734f8f" />)
 
 ### 2. Customer & Contract Analysis
 ![Customer & Contract Analysis](<img width="1163" height="747" alt="Customer   Contract Analysis-2" src="https://github.com/user-attachments/assets/b4e3a4fd-1796-4c46-9a25-3338c50c0573" />)
 
 ### 3. Services & Payment Deep-Dive
-![Services & Payment Deep-Dive](Services%20&%20Payment%20Deep-Dive-3.webp)
+![Services & Payment Deep-Dive](<img width="1162" height="742" alt="Services   Payment Deep-Dive-3" src="https://github.com/user-attachments/assets/742ebaad-16ef-42c9-b8ba-13bd64229689" />)
 
 ### 4. Financial Exposure & Recommendations
-![Financial Exposure & Recommendations](Financial%20Exposure%20&%20Recommendations-4.webp)
+![Financial Exposure & Recommendations](<img width="1167" height="742" alt="Financial Exposure   Recommendations-4" src="https://github.com/user-attachments/assets/755129e4-44ad-45a6-86cb-c50f7a03222f" />)
 
