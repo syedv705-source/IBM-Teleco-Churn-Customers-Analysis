@@ -29,15 +29,16 @@ An end-to-end 4-page Power BI report analyzing customer retention, churn drivers
 - `assets/` — Exported 16:9 page screenshots and custom canvas backgrounds
 
 ## Dashboard Previews
+
 ### 1. Executive Overview
-![Executive Overview](page1-overview.png)
+![Executive Overview](Executive%20Overview-1.webp)
 
 ### 2. Customer & Contract Analysis
-![Customer and Contract Analysis](page2-customer-contract.png)
+![Customer & Contract Analysis](Customer%20&%20Contract%20Analysis-2.webp)
 
 ### 3. Services & Payment Deep-Dive
-![Services and Payment Deep-Dive](page3-services-payment.png)
+![Services & Payment Deep-Dive](Services%20&%20Payment%20Deep-Dive-3.webp)
 
 ### 4. Financial Exposure & Recommendations
-![Financial Exposure and Recommendations](page4-financial-recommendations.png)
+![Financial Exposure & Recommendations](Financial%20Exposure%20&%20Recommendations-4.webp)
 
