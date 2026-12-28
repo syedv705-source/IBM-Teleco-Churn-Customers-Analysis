@@ -34,7 +34,7 @@ An end-to-end 4-page Power BI report analyzing customer retention, churn drivers
 ![Executive Overview](Executive%20Overview-1.webp)
 
 ### 2. Customer & Contract Analysis
-![Customer & Contract Analysis](Customer%20&%20Contract%20Analysis-2.webp)
+![Customer & Contract Analysis](<img width="1163" height="747" alt="Customer   Contract Analysis-2" src="https://github.com/user-attachments/assets/b4e3a4fd-1796-4c46-9a25-3338c50c0573" />)
 
 ### 3. Services & Payment Deep-Dive
 ![Services & Payment Deep-Dive](Services%20&%20Payment%20Deep-Dive-3.webp)
